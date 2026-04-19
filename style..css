@@ -1,0 +1,6 @@
+/* Definisce lo stile del corpo della pagina */
+body {
+    font-family: 'Georgia', serif;
+    background-color: #fdfaf0;
+    margin: 0;
+}
